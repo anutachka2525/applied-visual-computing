@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f4ef">
+  <title>Landtagswahl Hessen 2023 – Wahlkreiskarte</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page-shell">
+    <header class="page-header">
+      <div>
+        <h1>LANDTAGSWAHL 2023</h1>
+        <p class="intro">Die Flächen zeigen die Gewinnerpartei der Wahlkreisstimme. Beim Überfahren oder Fokussieren erscheint das Kreisdiagramm mit den Stimmenanteilen.</p>
+      </div>
+      <div class="election-stamp" aria-label="Wahl am 8. Oktober 2023">
+        <span>WAHLTAG</span>
+        <strong>08.10.2023</strong>
+      </div>
+    </header>
+
+    <section class="visualization" aria-labelledby="map-heading">
+      <div class="panel-heading">
+        <div>
+          <p class="eyebrow">ERGEBNISSE NACH WAHLKREIS</p>
+          <h2 id="map-heading">Wer liegt wo vorn?</h2>
+        </div>
+        <label class="select-label" for="vote-type">
+          Stimmen in den Diagrammen
+          <select id="vote-type">
+            <option value="Wahlkreisstimmen">Wahlkreisstimmen</option>
+            <option value="Landesstimmen">Landesstimmen</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="summary-row">
+        <p id="district-count" class="district-count" aria-live="polite">Ergebnisse werden geladen …</p>
+        <p class="map-hint">Über eine Wahlkreisfläche fahren oder sie per Tastatur fokussieren</p>
+      </div>
+
+      <div class="map-layout">
+        <div class="map-frame">
+          <svg id="map" role="group" aria-labelledby="map-title map-description">
+            <title id="map-title">Wahlkreiskarte der Landtagswahl in Hessen 2023</title>
+            <desc id="map-description">Die Wahlkreise sind nach der Gewinnerpartei eingefärbt. Kreisdiagramme zeigen die Stimmenanteile.</desc>
+          </svg>
+          <div id="tooltip" class="tooltip" role="status" aria-live="polite" hidden></div>
+        </div>
+        <aside class="legend-panel" aria-label="Legende">
+          <h3>Gewinnerpartei</h3>
+          <div id="winner-legend" class="legend-list"></div>
+          <div class="legend-divider"></div>
+          <h3>Stimmenanteile</h3>
+          <p id="pie-legend-note" class="legend-note">Sechs größte Parteien; Rest gebündelt</p>
+          <div id="pie-legend" class="legend-list"></div>
+          <p class="source-note">Quelle: Hessisches Statistisches Landesamt, Landtagswahl 2023</p>
+        </aside>
+      </div>
+
+      <p id="load-error" class="load-error" role="alert" hidden></p>
+    </section>
+    <footer class="page-footer">Interaktive Datenvisualisierung · Hessen</footer>
+  </main>
+
+  <script src="https://d3js.org/d3.v7.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
