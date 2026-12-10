@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f2eb">
+  <title>Coffee Flavours — Sunburst</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://d3js.org/d3.v7.min.js"></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="page-shell">
+    <header class="page-header">
+      <h1 id="page-title">Sunburst Partition Chart</h1>
+    </header>
+
+    <section class="sunburst-guide" aria-labelledby="guide-heading">
+      <h2 id="guide-heading">Visualization technique breakdown</h2>
+      <div class="guide-content">
+        <div class="guide-copy">
+          <article class="guide-item">
+            <h3>What is it?</h3>
+            <p>A Sunburst Partition Chart is a circular visualization used to represent hierarchical data. It consists of several concentric rings, where each ring represents a different level of the hierarchy.</p>
+            <p>The innermost circle represents the main category (root), while the outer rings show increasingly detailed subcategories. The size of each segment can represent its relative value or proportion.</p>
+            <p>It is essentially a multi-level pie chart that makes complex hierarchical structures easier to understand.</p>
+          </article>
+          <article class="guide-item">
+            <h3>When should you use a Sunburst chart?</h3>
+            <p>Sunburst charts are often a good alternative to treemaps. They are useful when you want to visualize hierarchical relationships and show how individual categories are divided into smaller subcategories.</p>
+          </article>
+          <article class="guide-item">
+            <h3>When shouldn't you use a Sunburst chart?</h3>
+            <p>Avoid Sunburst charts when working with very deep hierarchies or a large number of branches. Outer slices can become very thin, labels become difficult to read, and comparing segments across different branches is challenging.</p>
+          </article>
+        </div>
+        <figure class="guide-example">
+          <img
+            src="images/sunburst-numerical-example.png"
+            alt="Example sunburst chart showing fictional tropical fruit sales. The inner ring shows family totals; the outer ring shows variety sales in thousands of units."
+            width="768"
+            height="768"
+            loading="lazy">
+          <figcaption>Example: the inner ring shows family totals and the outer ring shows variety sales. All values are fictional.</figcaption>
+        </figure>
+      </div>
+      <div class="guide-notes">
+        <h3>Things to pay attention to:</h3>
+        <ul>
+          <li><strong>Data structure:</strong> Organizing categories and subcategories correctly can be challenging, especially with many levels.</li>
+          <li><strong>Readability:</strong> Too many categories create very small segments, making labels difficult to read.</li>
+          <li><strong>Colors:</strong> Using consistent color groups helps users recognize which segments belong together.</li>
+          <li><strong>Segment sizes:</strong> Comparing segment sizes across different rings can be misleading. Comparisons are most meaningful between segments at the same hierarchical level.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="chart-card" aria-labelledby="chart-heading">
+      <div class="chart-topline">
+        <div>
+          <h2 id="chart-heading">Coffee Taster's Flavor Wheel</h2>
+          <p class="intro">Visual tool used in the coffee industry to describe and classify the different flavors and aromas that can be found in coffee. The wheel helps coffee professionals and consumers identify, describe and communicate flavor characteristics.</p>
+        </div>
+      </div>
+      <div class="chart-wrap">
+        <svg id="sunburst" role="img" aria-labelledby="chart-heading chart-description"></svg>
+        <p id="chart-description" class="sr-only">A radial hierarchy of coffee flavour families and tasting notes.</p>
+        <div id="tooltip" class="tooltip" role="status" aria-live="polite" hidden></div>
+      </div>
+      <p id="load-error" class="load-error" role="alert" hidden></p>
+      <footer class="chart-footer">
+        <span><i class="legend-dot"></i> COFFEE TASTER’S FLAVOR WHEEL CREATED USING THE SENSORY
+LEXICON DEVELOPED BY WORLD COFFEE RESEARCH</span>
+        <span>© 2016 SCA AND WCR</span>
+      </footer>
+    </section>
+  </main>
+</body>
+</html>

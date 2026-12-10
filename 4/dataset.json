@@ -1,0 +1,545 @@
+{
+  "title": "Coffee Flavours",
+  "categories": [
+    {
+      "id": "fruity",
+      "name": "Fruity",
+      "color": "#DF171F",
+      "children": [
+        {
+          "id": "berry",
+          "name": "Berry",
+          "color": "#D94B55",
+          "children": [
+            {
+              "id": "blackberry",
+              "name": "Blackberry"
+            },
+            {
+              "id": "raspberry",
+              "name": "Raspberry"
+            },
+            {
+              "id": "blueberry",
+              "name": "Blueberry"
+            },
+            {
+              "id": "strawberry",
+              "name": "Strawberry"
+            }
+          ]
+        },
+        {
+          "id": "dried-fruit",
+          "name": "Dried fruit",
+          "color": "#C84B4A",
+          "children": [
+            {
+              "id": "raisin",
+              "name": "Raisin"
+            },
+            {
+              "id": "prune",
+              "name": "Prune"
+            }
+          ]
+        },
+        {
+          "id": "other-fruit",
+          "name": "Other fruit",
+          "color": "#F0644D",
+          "children": [
+            {
+              "id": "coconut",
+              "name": "Coconut"
+            },
+            {
+              "id": "cherry",
+              "name": "Cherry"
+            },
+            {
+              "id": "pomegranate",
+              "name": "Pomegranate"
+            },
+            {
+              "id": "pineapple",
+              "name": "Pineapple"
+            },
+            {
+              "id": "grape",
+              "name": "Grape"
+            },
+            {
+              "id": "apple",
+              "name": "Apple"
+            },
+            {
+              "id": "peach",
+              "name": "Peach"
+            },
+            {
+              "id": "pear",
+              "name": "Pear"
+            }
+          ]
+        },
+        {
+          "id": "citrus-fruit",
+          "name": "Citrus fruit",
+          "color": "#F6A329",
+          "children": [
+            {
+              "id": "grapefruit",
+              "name": "Grapefruit"
+            },
+            {
+              "id": "orange",
+              "name": "Orange"
+            },
+            {
+              "id": "lemon",
+              "name": "Lemon"
+            },
+            {
+              "id": "lime",
+              "name": "Lime"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sour-fermented",
+      "name": "Sour/Fermented",
+      "color": "#E7C20A",
+      "children": [
+        {
+          "id": "sour",
+          "name": "Sour",
+          "color": "#E7C918",
+          "children": [
+            {
+              "id": "sour-aromatics",
+              "name": "Sour aromatics"
+            },
+            {
+              "id": "acetic-acid",
+              "name": "Acetic acid"
+            },
+            {
+              "id": "butyric-acid",
+              "name": "Butyric acid"
+            },
+            {
+              "id": "isovaleric-acid",
+              "name": "Isovaleric acid"
+            },
+            {
+              "id": "citric-acid",
+              "name": "Citric acid"
+            },
+            {
+              "id": "malic-acid",
+              "name": "Malic acid"
+            }
+          ]
+        },
+        {
+          "id": "alcohol-fermented",
+          "name": "Alcohol/Fermented",
+          "color": "#B49B35",
+          "children": [
+            {
+              "id": "winey",
+              "name": "Winey"
+            },
+            {
+              "id": "whiskey",
+              "name": "Whiskey"
+            },
+            {
+              "id": "fermented",
+              "name": "Fermented"
+            },
+            {
+              "id": "overripe",
+              "name": "Overripe"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "green-vegetative",
+      "name": "Green/Vegetative",
+      "color": "#16823B",
+      "children": [
+        {
+          "id": "olive-oil",
+          "name": "Olive oil",
+          "color": "#8DAA2D",
+          "children": []
+        },
+        {
+          "id": "raw",
+          "name": "Raw",
+          "color": "#9DBA36",
+          "children": []
+        },
+        {
+          "id": "green-vegetative-notes",
+          "name": "Green/Vegetative",
+          "color": "#329F59",
+          "children": [
+            {
+              "id": "under-ripe",
+              "name": "Under-ripe"
+            },
+            {
+              "id": "peapod",
+              "name": "Peapod"
+            },
+            {
+              "id": "fresh",
+              "name": "Fresh"
+            },
+            {
+              "id": "dark-green",
+              "name": "Dark green"
+            },
+            {
+              "id": "vegetative",
+              "name": "Vegetative"
+            },
+            {
+              "id": "hay-like",
+              "name": "Hay-like"
+            },
+            {
+              "id": "herb-like",
+              "name": "Herb-like"
+            }
+          ]
+        },
+        {
+          "id": "beany",
+          "name": "Beany",
+          "color": "#5B9B7C",
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "other",
+      "name": "Other",
+      "color": "#0DA4B2",
+      "children": [
+        {
+          "id": "chemical",
+          "name": "Chemical",
+          "color": "#78BEC6",
+          "children": [
+            {
+              "id": "rubber",
+              "name": "Rubber"
+            },
+            {
+              "id": "skunky",
+              "name": "Skunky"
+            },
+            {
+              "id": "petroleum",
+              "name": "Petroleum"
+            },
+            {
+              "id": "medicinal",
+              "name": "Medicinal"
+            },
+            {
+              "id": "salty",
+              "name": "Salty"
+            },
+            {
+              "id": "bitter",
+              "name": "Bitter"
+            }
+          ]
+        },
+        {
+          "id": "papery-musty",
+          "name": "Papery/Musty",
+          "color": "#9FB3B5",
+          "children": [
+            {
+              "id": "phenolic",
+              "name": "Phenolic"
+            },
+            {
+              "id": "meaty-brothy",
+              "name": "Meaty/Brothy"
+            },
+            {
+              "id": "animalic",
+              "name": "Animalic"
+            },
+            {
+              "id": "musty-earthy",
+              "name": "Musty/Earthy"
+            },
+            {
+              "id": "musty-dusty",
+              "name": "Musty/Dusty"
+            },
+            {
+              "id": "moldy-damp",
+              "name": "Moldy/Damp"
+            },
+            {
+              "id": "woody",
+              "name": "Woody"
+            },
+            {
+              "id": "papery",
+              "name": "Papery"
+            },
+            {
+              "id": "cardboard",
+              "name": "Cardboard"
+            },
+            {
+              "id": "stale",
+              "name": "Stale"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "roasted",
+      "name": "Roasted",
+      "color": "#C84B32",
+      "children": [
+        {
+          "id": "cereal",
+          "name": "Cereal",
+          "color": "#DDAF60",
+          "children": [
+            {
+              "id": "malt",
+              "name": "Malt"
+            },
+            {
+              "id": "grain",
+              "name": "Grain"
+            }
+          ]
+        },
+        {
+          "id": "burnt",
+          "name": "Burnt",
+          "color": "#B98462",
+          "children": [
+            {
+              "id": "brown-roast",
+              "name": "Brown Roast"
+            },
+            {
+              "id": "smoky",
+              "name": "Smoky"
+            },
+            {
+              "id": "ashy",
+              "name": "Ashy"
+            },
+            {
+              "id": "acrid",
+              "name": "Acrid"
+            }
+          ]
+        },
+        {
+          "id": "tobacco",
+          "name": "Tobacco",
+          "color": "#D6B46D",
+          "children": []
+        },
+        {
+          "id": "pipe-tobacco",
+          "name": "Pipe tobacco",
+          "color": "#C9A05D",
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "spices",
+      "name": "Spices",
+      "color": "#A51E43",
+      "children": [
+        {
+          "id": "brown-spice",
+          "name": "Brown spice",
+          "color": "#AD4E5B",
+          "children": [
+            {
+              "id": "anise",
+              "name": "Anise"
+            },
+            {
+              "id": "nutmeg",
+              "name": "Nutmeg"
+            },
+            {
+              "id": "cinnamon",
+              "name": "Cinnamon"
+            },
+            {
+              "id": "clove",
+              "name": "Clove"
+            }
+          ]
+        },
+        {
+          "id": "pepper",
+          "name": "Pepper",
+          "color": "#C83F43",
+          "children": []
+        },
+        {
+          "id": "pungent",
+          "name": "Pungent",
+          "color": "#764656",
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "nutty-cocoa",
+      "name": "Nutty/Cocoa",
+      "color": "#B77D5B",
+      "children": [
+        {
+          "id": "nutty",
+          "name": "Nutty",
+          "color": "#C28B6D",
+          "children": [
+            {
+              "id": "peanuts",
+              "name": "Peanuts"
+            },
+            {
+              "id": "hazelnut",
+              "name": "Hazelnut"
+            },
+            {
+              "id": "almond",
+              "name": "Almond"
+            }
+          ]
+        },
+        {
+          "id": "cocoa",
+          "name": "Cocoa",
+          "color": "#B7784E",
+          "children": [
+            {
+              "id": "chocolate",
+              "name": "Chocolate"
+            },
+            {
+              "id": "dark-chocolate",
+              "name": "Dark Chocolate"
+            }
+          ]
+        }
+      ]
+    
+    },
+    {
+      "id": "sweet",
+      "name": "Sweet",
+      "color": "#E8562D",
+      "children": [
+        {
+          "id": "brown-sugar",
+          "name": "Brown sugar",
+          "color": "#D2585A",
+          "children": [
+            {
+              "id": "molasses",
+              "name": "Molasses"
+            },
+            {
+              "id": "maple-syrup",
+              "name": "Maple syrup"
+            },
+            {
+              "id": "caramelized",
+              "name": "Caramelized"
+            },
+            {
+              "id": "honey",
+              "name": "Honey"
+            }
+          ]
+        },
+        {
+          "id": "vanilla",
+          "name": "Vanilla",
+          "color": "#F18B7B",
+          "children": []
+        },
+        {
+          "id": "vanillin",
+          "name": "Vanillin",
+          "color": "#F39B91",
+          "children": []
+        },
+        {
+          "id": "overall-sweet",
+          "name": "Overall sweet",
+          "color": "#E87879",
+          "children": []
+        },
+        {
+          "id": "sweet-aromatics",
+          "name": "Sweet Aromatics",
+          "color": "#C75B70",
+          "children": []
+        }        
+      ]
+    },
+    {
+      "id": "floral",
+      "name": "Floral",
+      "color": "#D70D70",
+      "children": [
+        {
+          "id": "black-tea",
+          "name": "Black Tea",
+          "color": "#8F5A6D",
+          "children": []
+        },
+        {
+          "id": "floral-notes",
+          "name": "Floral",
+          "color": "#D96598",
+          "children": [
+            {
+              "id": "chamomile",
+              "name": "Chamomile"
+            },
+            {
+              "id": "rose",
+              "name": "Rose"
+            },
+            {
+              "id": "jasmine",
+              "name": "Jasmine"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
