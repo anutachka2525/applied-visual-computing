@@ -34,6 +34,14 @@ body {
   text-align: center;
 }
 
+.eyebrow {
+  margin: 0 0 9px;
+  color: #8a7352;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .16em;
+}
+
 h1,
 h2,
 p {
@@ -62,105 +70,6 @@ h1 em {
   line-height: 1.65;
 }
 
-.sunburst-guide {
-  margin-bottom: 24px;
-  padding: 26px 32px;
-  border: 1px solid rgba(54, 59, 48, .09);
-  border-radius: 20px;
-  background: rgba(255, 255, 255, .79);
-  box-shadow: 0 20px 70px rgba(67, 55, 37, .08);
-}
-
-.sunburst-guide > h2 {
-  margin-bottom: 20px;
-  font-family: "Playfair Display", Georgia, serif;
-  font-size: clamp(20px, 3vw, 26px);
-  font-weight: 500;
-}
-
-.guide-content {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(280px, 400px);
-  align-items: center;
-  gap: 32px;
-}
-
-.guide-copy {
-  display: grid;
-  gap: 18px;
-}
-
-.guide-item h3 {
-  margin-bottom: 8px;
-  color: #425547;
-  font-size: 14px;
-  font-weight: 600;
-}
-
-.guide-item p {
-  margin-bottom: 10px;
-  color: #70766e;
-  font-size: 13px;
-  line-height: 1.65;
-}
-
-.guide-item p:last-child {
-  margin-bottom: 0;
-}
-
-.guide-example {
-  width: 100%;
-  max-width: 400px;
-  margin: 0 auto;
-}
-
-.guide-example img {
-  display: block;
-  width: 100%;
-  height: auto;
-  border-radius: 12px;
-}
-
-.guide-example figcaption {
-  margin-top: 10px;
-  color: #70766e;
-  font-size: 12px;
-  line-height: 1.55;
-  text-align: center;
-}
-
-.guide-notes {
-  margin-top: 26px;
-  padding-top: 22px;
-  border-top: 1px solid #eeece5;
-}
-
-.guide-notes h3 {
-  margin-bottom: 14px;
-  color: #425547;
-  font-size: 14px;
-  font-weight: 600;
-}
-
-.guide-notes ul {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 12px 32px;
-  margin: 0;
-  padding-left: 20px;
-}
-
-.guide-notes li {
-  padding-left: 2px;
-  color: #70766e;
-  font-size: 13px;
-  line-height: 1.6;
-}
-
-.guide-notes strong {
-  color: #425547;
-}
-
 .chart-card {
   overflow: hidden;
   padding: 25px 32px 18px;
@@ -171,6 +80,7 @@ h1 em {
 }
 
 .chart-topline,
+.chart-meta,
 .chart-footer {
   display: flex;
   align-items: center;
@@ -180,10 +90,47 @@ h1 em {
 
 .chart-topline h2 {
   margin: 0;
-  margin-bottom: 10px;
   font-family: "Playfair Display", Georgia, serif;
   font-size: clamp(19px, 3vw, 25px);
   font-weight: 500;
+}
+
+.reset-button {
+  flex: 0 0 auto;
+  padding: 9px 13px;
+  border: 1px solid #dcd9d0;
+  border-radius: 999px;
+  background: #fff;
+  color: #465146;
+  font: inherit;
+  font-size: 12px;
+  cursor: pointer;
+  transition: background .2s ease, border-color .2s ease;
+}
+
+.reset-button:not(:disabled):hover {
+  border-color: #9ca68f;
+  background: #f3f5ef;
+}
+
+.reset-button:disabled {
+  color: #a4a69e;
+  cursor: default;
+}
+
+.chart-meta {
+  margin-top: 17px;
+  color: #777d73;
+  font-size: 11px;
+}
+
+.chart-meta p {
+  margin: 0;
+}
+
+#breadcrumb {
+  color: #425547;
+  font-weight: 600;
 }
 
 .chart-wrap {
@@ -202,6 +149,14 @@ h1 em {
 .sunburst-arc {
   stroke: rgba(255, 255, 255, .94);
   stroke-width: 1.5px;
+  cursor: pointer;
+  transition: filter .15s ease, opacity .2s ease;
+}
+
+.sunburst-arc:hover,
+.sunburst-arc:focus {
+  filter: brightness(1.09);
+  outline: none;
 }
 
 .arc-label {
@@ -229,6 +184,23 @@ h1 em {
   fill: #fbfaf6;
   stroke: #e8e4da;
   stroke-width: 1px;
+  cursor: pointer;
+}
+
+.center-title {
+  fill: #29372d;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 17px;
+  font-weight: 500;
+  pointer-events: none;
+}
+
+.center-subtitle {
+  fill: #84877d;
+  font-family: "DM Sans", sans-serif;
+  font-size: 9px;
+  letter-spacing: .08em;
+  pointer-events: none;
 }
 
 .tooltip {
@@ -286,17 +258,6 @@ h1 em {
   clip-path: inset(50%);
 }
 
-@media (max-width: 760px) {
-  .guide-content {
-    grid-template-columns: 1fr;
-    gap: 24px;
-  }
-
-  .guide-example {
-    max-width: 400px;
-  }
-}
-
 @media (max-width: 640px) {
   .page-shell {
     width: min(100% - 24px, 540px);
@@ -312,19 +273,24 @@ h1 em {
     border-radius: 15px;
   }
 
-  .sunburst-guide {
-    margin-bottom: 20px;
-    padding: 20px 15px;
-    border-radius: 15px;
-  }
-
-  .guide-notes ul {
-    grid-template-columns: 1fr;
-    gap: 10px;
-  }
-
   .chart-topline {
     align-items: flex-start;
+  }
+
+  .chart-topline .eyebrow {
+    font-size: 8px;
+  }
+
+  .reset-button {
+    padding: 8px 10px;
+    font-size: 11px;
+  }
+
+  .chart-meta {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 5px;
+    margin-top: 14px;
   }
 
   .chart-footer {
